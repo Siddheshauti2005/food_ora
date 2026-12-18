@@ -4,16 +4,16 @@ import { motion } from 'framer-motion';
 
 const Profile = () => {
     // Hardcoded User Info as per request
-    const user = {
-        name: "Siddhesh Auti",
-        email: "autisiddhesh4@gmail.com",
-        phone: "+91 98765 43210"
-    };
+  const user = {
+    name: "Demo User",
+    email: "demo@example.com",
+    phone: "0000000000"
+};
 
-    const savedAddresses = [
-        { type: "Home", text: "Flat 402, Green Valley, Panch Pakadi, Thane West" },
-        { type: "Work", text: "Tech Park, Airoli, Navi Mumbai" }
-    ];
+const savedAddresses = [
+    { type: "Home", text: "Sample Home Address" },
+    { type: "Work", text: "Sample Office Address" }
+];
 
     return (
         <motion.div
